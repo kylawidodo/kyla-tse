@@ -1,5 +1,5 @@
 # CS50 TSE
-## Kyla Widodo (kylawidodo1)
+## Kyla Widodo 
 
 The assignment and Specs are in a [public repo](https://github.com/CS50Spring2023/labs/tse).
 Do not clone that repo; view it on GitHub.
